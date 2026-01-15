@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+       xsi:noNamespaceSchemaLocation="../xsd/users.xsd">
+  
+  <!-- ============================================ -->
+  <!-- DONNÉES UTILISATEURS - CLINIQUE MAROCAINE    -->
+  <!-- ============================================ -->
+  
+  <!-- Administrateur -->
+  <user id="user_001">
+    <nom>Bennani</nom>
+    <prenom>Karim</prenom>
+    <email>admin@medical.ma</email>
+    <password>$2a$12$W5NKV74w8Ow8IFW6sbOPwOXTEuD9JPbPCq1.LV/ZEDNf8sS4.ghwu</password>
+    <role>admin</role>
+    <genre>homme</genre>
+    <telephone>0612345678</telephone>
+  </user>
+  
+  <!-- Médecin Dentiste -->
+  <user id="user_002">
+    <nom>Alami</nom>
+    <prenom>Rachid</prenom>
+    <email>dr.alami@medical.ma</email>
+    <password>$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy</password>
+    <role>medecin</role>
+    <genre>homme</genre>
+    <specialite>Dentiste</specialite>
+    <telephone>0661234567</telephone>
+  </user>
+  
+  <!-- Secrétaire -->
+  <user id="user_003">
+    <nom>Chaoui</nom>
+    <prenom>Fatima</prenom>
+    <email>fatima.chaoui@medical.ma</email>
+    <password>$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy</password>
+    <role>secretaire</role>
+    <genre>femme</genre>
+    <telephone>0623456789</telephone>
+  </user>
+  
+  <!-- Patient 1 -->
+  <user id="user_004">
+    <nom>Ouahlim</nom>
+    <prenom>Ahmed</prenom>
+    <email>ahmed.ouahlim@gmail.com</email>
+    <password>$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy</password>
+    <role>patient</role>
+    <genre>homme</genre>
+    <dateNaissance>1985-03-15</dateNaissance>
+    <adresse>12 Rue Al Massira, Casablanca</adresse>
+    <telephone>0634567890</telephone>
+  </user>
+  
+  <!-- Patient 2 -->
+  <user id="user_005">
+    <nom>Kaydi</nom>
+    <prenom>Salma</prenom>
+    <email>salma.kaydi@gmail.com</email>
+    <password>$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy</password>
+    <role>patient</role>
+    <genre>femme</genre>
+    <dateNaissance>1992-07-22</dateNaissance>
+    <adresse>45 Avenue Mohammed V, Rabat</adresse>
+    <telephone>0645678901</telephone>
+  </user>
+  
+  <!-- Patient 3 -->
+  <user id="user_006">
+    <nom>Azaouaghe</nom>
+    <prenom>Youssef</prenom>
+    <email>youssef.azaouaghe@gmail.com</email>
+    <password>$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy</password>
+    <role>patient</role>
+    <genre>homme</genre>
+    <dateNaissance>1978-11-05</dateNaissance>
+    <adresse>78 Boulevard Zerktouni, Marrakech</adresse>
+    <telephone>0656789012</telephone>
+  </user>
+  
+</users>

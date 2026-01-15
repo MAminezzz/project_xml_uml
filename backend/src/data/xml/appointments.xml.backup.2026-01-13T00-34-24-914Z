@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appointments>
+  <xmlns:xsi>http://www.w3.org/2001/XMLSchema-instance</xmlns:xsi>
+  <xsi:noNamespaceSchemaLocation>../xsd/appointments.xsd</xsi:noNamespaceSchemaLocation>
+  <appointment>
+    <id>rdv_001</id>
+    <patientId>user_004</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-13</date>
+    <heure>09:00</heure>
+    <duree>30</duree>
+    <status>confirme</status>
+    <motif>Consultation générale et bilan de santé complet</motif>
+    <notes>Patient confirmé par téléphone. Apporter les résultats d'analyses.</notes>
+    <dateCreation>2026-01-10T14:30:00</dateCreation>
+    <dateModification>2026-01-13T00:23:33.520Z</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_002</id>
+    <patientId>user_005</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-14</date>
+    <heure>10:30</heure>
+    <duree>45</duree>
+    <status>annule</status>
+    <motif>Suivi de traitement pour diabète de type 2</motif>
+    <notes>Renouvellement d'ordonnance à prévoir. Patient en attente de confirmation.</notes>
+    <dateCreation>2026-01-11T09:15:00</dateCreation>
+    <dateModification>2026-01-13T00:20:46.915Z</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_003</id>
+    <patientId>user_006</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-15</date>
+    <heure>14:00</heure>
+    <duree>60</duree>
+    <status>confirme</status>
+    <motif>Consultation spécialisée pour douleurs articulaires chroniques</motif>
+    <notes>Prévoir radiographie. Patient confirmé, très ponctuel habituellement.</notes>
+    <dateCreation>2026-01-08T11:20:00</dateCreation>
+    <dateModification>2026-01-13T08:30:00</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_004</id>
+    <patientId>user_004</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-16</date>
+    <heure>11:00</heure>
+    <duree>30</duree>
+    <status>termine</status>
+    <motif>Contrôle post-opératoire et retrait de fils</motif>
+    <notes>Annulé par le patient pour raisons professionnelles. À reprogrammer.</notes>
+    <dateCreation>2026-01-09T15:45:00</dateCreation>
+    <dateModification>2026-01-13T00:08:44.245Z</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_005</id>
+    <patientId>user_005</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-17</date>
+    <heure>15:30</heure>
+    <duree>45</duree>
+    <status>confirme</status>
+    <motif>Vaccination annuelle contre la grippe saisonnière</motif>
+    <notes>Patient allergique à la pénicilline. Vaccination confirmée par SMS.</notes>
+    <dateCreation>2026-01-12T10:00:00</dateCreation>
+    <dateModification>2026-01-13T14:15:00</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_006</id>
+    <patientId>user_006</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-20</date>
+    <heure>09:00</heure>
+    <duree>90</duree>
+    <status>en_attente</status>
+    <motif>Bilan cardiologique complet avec électrocardiogramme</motif>
+    <notes>Patient à jeun obligatoire. Prévoir analyses sanguines. En attente de confirmation.</notes>
+    <dateCreation>2026-01-13T16:30:00</dateCreation>
+  </appointment>
+  <appointment>
+    <id>rdv_007</id>
+    <patientId>user_004</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-21</date>
+    <heure>14:30</heure>
+    <duree>30</duree>
+    <status>confirme</status>
+    <motif>Consultation de suivi pour hypertension artérielle</motif>
+    <notes>Contrôle de la tension. Patient sous traitement depuis 6 mois. Confirmé.</notes>
+    <dateCreation>2026-01-14T11:45:00</dateCreation>
+    <dateModification>2026-01-15T09:20:00</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_008</id>
+    <patientId>user_005</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-22</date>
+    <heure>10:00</heure>
+    <duree>45</duree>
+    <status>termine</status>
+    <motif>Consultation d'urgence pour forte fièvre et maux de tête</motif>
+    <notes>Grippe diagnostiquée. Prescription d'antipyrétiques et repos. Rendez-vous terminé avec succès.</notes>
+    <dateCreation>2026-01-21T18:30:00</dateCreation>
+    <dateModification>2026-01-22T10:50:00</dateModification>
+  </appointment>
+  <appointment>
+    <id>rdv_009</id>
+    <patientId>user_006</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-24</date>
+    <heure>11:30</heure>
+    <duree>60</duree>
+    <status>en_attente</status>
+    <motif>Consultation dermatologique pour éruption cutanée persistante</motif>
+    <notes>Patient signale démangeaisons depuis 2 semaines. En attente de confirmation du RDV.</notes>
+    <dateCreation>2026-01-13T13:20:00</dateCreation>
+  </appointment>
+  <appointment>
+    <id>rdv_010</id>
+    <patientId>user_004</patientId>
+    <medecinId>user_002</medecinId>
+    <secretaireId>user_003</secretaireId>
+    <date>2026-01-26</date>
+    <heure>16:00</heure>
+    <duree>30</duree>
+    <status>confirme</status>
+    <motif>Renouvellement d'ordonnance pour traitement chronique</motif>
+    <notes>Patient régulier. Traitement pour cholestérol à renouveler. Confirmé par email.</notes>
+    <dateCreation>2026-01-15T10:30:00</dateCreation>
+    <dateModification>2026-01-16T14:00:00</dateModification>
+  </appointment>
+</appointments>
