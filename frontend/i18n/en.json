@@ -195,6 +195,7 @@
     "resetPassword": "Reset password",
     "loginSuccess": "Login successful",
     "loginError": "Invalid email or password",
+    "accountDisabled": "Your account has been disabled. Please contact an administrator.",
     "logoutSuccess": "Logout successful",
     "welcome": "Welcome",
     "welcomeBack": "Welcome back",
@@ -487,7 +488,8 @@
     "newPatientQuestion": "New patient?",
     "registrationSuccess": "Registration successful!",
     "registrationSuccessDesc": "Sign in now with your email and password.",
-    "morocco": "Morocco"
+    "morocco": "Morocco",
+    "casablanca": "Casablanca"
   },
   "cancellations": {
     "title": "Cancelled Appointments",

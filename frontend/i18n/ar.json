@@ -202,6 +202,7 @@
     "resetPassword": "إعادة تعيين كلمة المرور",
     "loginSuccess": "تم تسجيل الدخول بنجاح",
     "loginError": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "accountDisabled": "تم تعطيل حسابك. يرجى الاتصال بمدير النظام.",
     "logoutSuccess": "تم تسجيل الخروج بنجاح",
     "welcome": "مرحباً",
     "welcomeBack": "مرحباً بعودتك",
@@ -490,7 +491,8 @@
     "newPatientQuestion": "مريض جديد؟",
     "registrationSuccess": "تم التسجيل بنجاح!",
     "registrationSuccessDesc": "قم بتسجيل الدخول الآن باستخدام بريدك الإلكتروني وكلمة المرور.",
-    "morocco": "المغرب"
+    "morocco": "المغرب",
+    "casablanca": "الدار البيضاء"
   },
   "cancellations": {
     "title": "المواعيد الملغاة",

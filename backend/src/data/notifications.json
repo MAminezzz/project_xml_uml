@@ -592,5 +592,41 @@
       "avatar": "/uploads/avatars/user_003-1768343294880.jpeg",
       "role": "secretaire"
     }
+  },
+  {
+    "id": "notif_1768525989325_dnduqynga",
+    "userId": "user_002",
+    "message": "Fatima Chaoui (Secrétaire) a modifié un rendez-vous\nNouvelle date: 2026-01-20 à 14:30",
+    "type": "appointment_modified",
+    "read": true,
+    "timestamp": "2026-01-16T01:13:09.325Z",
+    "metadata": {
+      "appointmentId": "rdv-1768492686079-750",
+      "event": "APPOINTMENT_MODIFIED"
+    },
+    "actor": {
+      "nom": "Chaoui",
+      "prenom": "Fatima",
+      "avatar": "/uploads/avatars/user_003-1768343294880.jpeg",
+      "role": "secretaire"
+    }
+  },
+  {
+    "id": "notif_1768525989557_v3prttgwu",
+    "userId": "user_010",
+    "message": "Fatima Chaoui (Secrétaire) a confirmé votre rendez-vous\nDate: 2026-01-20 à 14:30\nMotif: Orthodontie\nMerci de vous présenter 10 minutes avant l'heure.",
+    "type": "appointment_confirmed",
+    "read": false,
+    "timestamp": "2026-01-16T01:13:09.557Z",
+    "metadata": {
+      "appointmentId": "rdv-1768492686079-750",
+      "event": "APPOINTMENT_CONFIRMED"
+    },
+    "actor": {
+      "nom": "Chaoui",
+      "prenom": "Fatima",
+      "avatar": "/uploads/avatars/user_003-1768343294880.jpeg",
+      "role": "secretaire"
+    }
   }
 ]

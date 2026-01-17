@@ -198,6 +198,7 @@
     "resetPassword": "Réinitialiser le mot de passe",
     "loginSuccess": "Connexion réussie",
     "loginError": "Email ou mot de passe incorrect",
+    "accountDisabled": "Votre compte a été désactivé. Contactez un administrateur.",
     "logoutSuccess": "Déconnexion réussie",
     "welcome": "Bienvenue",
     "welcomeBack": "Bon retour",
@@ -525,7 +526,8 @@
     "newPatientQuestion": "Nouveau patient ?",
     "registrationSuccess": "Inscription réussie !",
     "registrationSuccessDesc": "Connectez-vous maintenant avec votre email et mot de passe.",
-    "morocco": "Maroc"
+    "morocco": "Maroc",
+    "casablanca": "Casablanca"
   },
   "cancellations": {
     "title": "Rendez-vous Annulés",
